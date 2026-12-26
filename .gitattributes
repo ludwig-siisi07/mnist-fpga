@@ -1,0 +1,3 @@
+*.bin binary
+*.mem text eol=lf
+mem/shifts.txt text eol=lf

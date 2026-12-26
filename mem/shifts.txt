@@ -1,0 +1,2 @@
+layer0_shift=8
+layer1_shift=6
