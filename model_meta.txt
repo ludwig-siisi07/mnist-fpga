@@ -1,0 +1,6 @@
+format=ieee754_float32_native_endian_headerless
+layout=row_major (weights[out_idx * in_size + in_idx])
+num_layers=3
+layer0: in=784 out=512 weights=401408 biases=512 act=relu
+layer1: in=512 out=256 weights=131072 biases=256 act=relu
+layer2: in=256 out=10 weights=2560 biases=10 act=softmax_or_logits
