@@ -1,0 +1,24 @@
+# Vivado build output
+.Xil/
+xsim.dir/
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+*.gen/
+*.ip_user_files/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+usage_statistics_webtalk.*
+
+# Python build output
+__pycache__/
+*.py[cod]
+.venv/
+
+# MNIST test data
+t10k-images-idx3-ubyte
+t10k-labels-idx1-ubyte
