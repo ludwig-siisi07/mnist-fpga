@@ -86,12 +86,17 @@ def reload(qlayers):
     return loaded
 
 
-def predict_int(qlayers, shifts, pixels):
+def scores_int(qlayers, shifts, pixels):
+    """The 10 last-layer accumulators for each image."""
     a = pixels.astype(np.int32)
     for (w, b), shift in zip(qlayers[:-1], shifts):
         a = requantise(a @ w.T + b, shift)
     w, b = qlayers[-1]
-    return np.argmax(a @ w.T + b, axis=1)
+    return a @ w.T + b
+
+
+def predict_int(qlayers, shifts, pixels):
+    return np.argmax(scores_int(qlayers, shifts, pixels), axis=1)
 
 
 def main():
